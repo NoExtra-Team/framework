@@ -2,9 +2,9 @@
 @ECHO OFF
 @CLS
 
-REM ----------------------------------------------------
-REM -*- NOEXTRA PROGRAM RMAC AND COMPRESSION PROGRAM -*-
-REM ----------------------------------------------------
+REM ------------------------------------------------
+REM -*- NOEXTRA PROGRAM RMAC COMPILATION PROGRAM -*-
+REM ------------------------------------------------
 
 SET NAME=Intro_46
 SET NAMEASMFILE=%NAME%.S
@@ -34,9 +34,9 @@ IF NOT EXIST %PROGRAM% GOTO :Error_Tools_Access
 :: -m   -> Switch CPU type
 ::
 
-ECHO ------------------------------------------------------------
-ECHO -*- NOEXTRA COMPILATION with RMAC AND COMPRESSION SCRIPT -*-
-ECHO ----------------------- ASSEMBLE ---------------------------
+ECHO --------------------------------------------
+ECHO -*- NOEXTRA COMPILATION with RMAC SCRIPT -*-
+ECHO ----------------- ASSEMBLE -----------------
 ECHO %RMAC-EXE-NEW% %OPTIONS-RMAC% %NAMEASMFILE%
 ECHO --------------------------------------------------------------
 %RMAC-EXE% %OPTIONS-RMAC% %NAMEASMFILE%

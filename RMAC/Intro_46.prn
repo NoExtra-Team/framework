@@ -1,5 +1,5 @@
 
-                                        Intro_46.S           Page 1       12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 1       12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
     1                                   *****************************************
@@ -60,7 +60,7 @@
    56  00000016  D0BC00000100           	add.l   #$100,d0                 ; Length of basepage
 
 
-                                        Intro_46.S           Page 2       12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 2       12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
    57  0000001C  220D                   	move.l  a5,d1                    ; Address to basepage
@@ -121,7 +121,7 @@
   112                                   
 
 
-                                        Intro_46.S           Page 3       12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 3       12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
   113                                   **************************** MAIN LOOP ************************>
@@ -182,7 +182,7 @@
   168  000000A8  48E7FFFE               	movem.l	d0-d7/a0-a6,-(a7)
 
 
-                                        Intro_46.S           Page 4       12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 4       12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
   169                                   
@@ -243,7 +243,7 @@
   224                                 - 	move.l	physique(pc),d0          ; Put physical Screen
 
 
-                                        Intro_46.S           Page 5       12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 5       12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
   225                                 - 	move.b	d0,d1                    ;
@@ -304,7 +304,7 @@
   280                                   .endif
 
 
-                                        Intro_46.S           Page 6       12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 6       12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
   281                                   
@@ -365,7 +365,7 @@
   336                                 - imra = $FFFFFA13
 
 
-                                        Intro_46.S           Page 7       12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 7       12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
   337                                 - imrb = $FFFFFA15
@@ -426,7 +426,7 @@
   392  0000018A  10F8FA27               	move.b $fffffa27.w,(a0)+         ; Sync character
 
 
-                                        Intro_46.S           Page 8       12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 8       12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
   393  0000018E  10F8FA29               	move.b $fffffa29.w,(a0)+         ; USART control
@@ -487,7 +487,7 @@
   448                                 - 	or.b #%01000000,(ierb).w         ; Enable keyboard
 
 
-                                        Intro_46.S           Page 9       12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 9       12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
   449                                 - 	or.b #%01000000,(imrb).w         ;
@@ -548,7 +548,7 @@
   504                                 - .endif
 
 
-                                        Intro_46.S           Page 10      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 10      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
   505                                   
@@ -609,7 +609,7 @@
   560  000002EE  4E4E                   	trap #14                         ;
 
 
-                                        Intro_46.S           Page 11      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 11      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
   561  000002F0  4FEF000C               	lea	12(sp),sp                    ;
@@ -670,7 +670,7 @@
        0000008E  203C0000039622D851C8   
 
 
-                                        Intro_46.S           Page 12      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 12      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00000098  FFFC43FA0FE8203A0FE0   
@@ -731,7 +731,7 @@
        000002BE  41FA099043FA0B6E20C9   
 
 
-                                        Intro_46.S           Page 13      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 13      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        000002C8  20C92089207A014A227A   
@@ -792,7 +792,7 @@
        000004EE  07943E01DE19DE473E36   
 
 
-                                        Intro_46.S           Page 14      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 14      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        000004F8  70004DFA06F951EEFFFD   
@@ -853,7 +853,7 @@
        0000071E  00000040000000620000   
 
 
-                                        Intro_46.S           Page 15      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 15      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00000728  0090000000BE00000024   
@@ -914,7 +914,7 @@
        0000094E  7A001A1CE9454DF65000   
 
 
-                                        Intro_46.S           Page 16      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 16      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00000958  23CE0000A29860881A1C   
@@ -975,7 +975,7 @@
        00000B7E  3F0560E04DFA006E0896   
 
 
-                                        Intro_46.S           Page 17      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 17      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00000B88  00044A2E004E670A3D7A   
@@ -1036,7 +1036,7 @@
        00000DAE  05050606000001010202   
 
 
-                                        Intro_46.S           Page 18      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 18      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00000DB8  03030404050506060707   
@@ -1097,7 +1097,7 @@
        00000FDE  00000000000000000000   
 
 
-                                        Intro_46.S           Page 19      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 19      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00000FE8  00000000000000000000   
@@ -1158,7 +1158,7 @@
        0000120E  00000000000000000000   
 
 
-                                        Intro_46.S           Page 20      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 20      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00001218  00000000000000000000   
@@ -1219,7 +1219,7 @@
        0000143E  00000000000000000000   
 
 
-                                        Intro_46.S           Page 21      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 21      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00001448  00000000000000000000   
@@ -1280,7 +1280,7 @@
        0000166E  00000000000000000000   
 
 
-                                        Intro_46.S           Page 22      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 22      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00001678  00000000000000000000   
@@ -1341,7 +1341,7 @@
        0000189E  00000000000000000000   
 
 
-                                        Intro_46.S           Page 23      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 23      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        000018A8  00000000000000000000   
@@ -1402,7 +1402,7 @@
        00001ACE  00000000000000000000   
 
 
-                                        Intro_46.S           Page 24      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 24      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00001AD8  00000000000000000000   
@@ -1463,7 +1463,7 @@
        00001CFE  00000000000000000000   
 
 
-                                        Intro_46.S           Page 25      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 25      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00001D08  00000000000000000000   
@@ -1524,7 +1524,7 @@
        00001F2E  180E0010FE0E0013FD0C   
 
 
-                                        Intro_46.S           Page 26      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 26      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00001F38  0018000000FF54484BFE   
@@ -1585,7 +1585,7 @@
        0000215E  000D01000D02000D0100   
 
 
-                                        Intro_46.S           Page 27      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 27      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00002168  0D00000DFF000DFE000D   
@@ -1646,7 +1646,7 @@
        0000238E  F93A025AF93B025FF93B   
 
 
-                                        Intro_46.S           Page 28      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 28      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00002398  0264F93C0269F93C026E   
@@ -1707,7 +1707,7 @@
        000025BE  0233023302FE020002FE   
 
 
-                                        Intro_46.S           Page 29      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 29      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        000025C8  053302FE0435023702FE   
@@ -1768,7 +1768,7 @@
        000027EE  01FE030001FE012201FE   
 
 
-                                        Intro_46.S           Page 30      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 30      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        000027F8  0300010001FE0118020C   
@@ -1829,7 +1829,7 @@
        00002A1E  010C04FE030002FE0118   
 
 
-                                        Intro_46.S           Page 31      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 31      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00002A28  011B01180213010C01FE   
@@ -1890,7 +1890,7 @@
        00002C4E  02FE010A020E02110113   
 
 
-                                        Intro_46.S           Page 32      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 32      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00002C58  01FE0300020002FE010C   
@@ -1951,7 +1951,7 @@
        00002E7E  013C013701330130012E   
 
 
-                                        Intro_46.S           Page 33      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 33      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
        00002E88  01290126012201260129   
@@ -2012,7 +2012,7 @@
   616  00000000 =00000001               	ds.w 1  ; Vertical Sync with int $70.w
 
 
-                                        Intro_46.S           Page 34      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 34      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
   617                                   
@@ -2073,7 +2073,7 @@
   672                                 - 	moveq  #0,d2
 
 
-                                        Intro_46.S           Page 35      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 35      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
   673                                 - 	moveq  #0,d3
@@ -2134,7 +2134,7 @@
   728                                 - 	bra.s execute_detournement
 
 
-                                        Intro_46.S           Page 36      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 36      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
   729                                 - routine_chk:	;	CHECK - LIGHT BLUE
@@ -2195,7 +2195,7 @@
   784                                   ***************************************************************************
 
 
-                                        Intro_46.S           Page 37      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 37      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
   785                                   Multi_boot:
@@ -2256,7 +2256,7 @@
   840                                   
 
 
-                                        Intro_46.S           Page 38      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 38      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
   841  00000392  0C470003               	cmpi.w #3,d7
@@ -2317,7 +2317,7 @@
   896                                   
 
 
-                                        Intro_46.S           Page 39      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 39      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 
 
   897                                   vga50:
@@ -2355,7 +2355,7 @@
   929                                   	END                                                       // *
 
 
-                                        Intro_46.S           Page 40      12:39:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
+                                        Intro_46.S           Page 40      12:52:10 am 24-Dec-2026        RMAC 2.2.24 (Win32)
 Symbol Table
 
              .find 000000000000035C  t 

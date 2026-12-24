@@ -2,9 +2,9 @@
 @ECHO OFF
 @CLS
 
-REM ------------------------------------------------------
-REM -*- NOEXTRA PROGRAM RG-ASM AND COMPRESSION PROGRAM -*-
-REM ------------------------------------------------------
+REM --------------------------------------------------
+REM -*- NOEXTRA PROGRAM RG-ASM COMPILATION PROGRAM -*-
+REM --------------------------------------------------
 
 SET NAME=Intro_47
 SET NAMEASMFILE=%NAME%.S
@@ -34,9 +34,9 @@ IF NOT EXIST %PROGRAM% GOTO :Error_Tools_Access
 :: --summary            Show the post-assembly bytes/cycles summary table on interactive stderr
 ::
 
-ECHO --------------------------------------------------------------
-ECHO -*- NOEXTRA COMPILATION with RG-ASM AND COMPRESSION SCRIPT -*-
-ECHO ----------------------------------- ASSEMBLE -----------------
+ECHO -----------------------------------------------
+ECHO -*- NOEXTRA COMPILATION with RG-ASM  SCRIPT -*-
+ECHO ------------------- ASSEMBLE ------------------
 ECHO %RG-ASM-EXE% %OPTIONS-RG-ASM% %NAMEASMFILE%
 ECHO --------------------------------------------------------------
 %RG-ASM-EXE% %OPTIONS-RG-ASM% %NAMEASMFILE%
