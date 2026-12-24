@@ -279,7 +279,7 @@ tadr = $FFFFFA1F
 * // Declarations here ...
 .endif
 
-	jsr (MUSIC+8)                    ; Play SNDH music
+	jsr MUSIC+8                      ; Play SNDH music
 
 	movem.l	(a7)+,d0-d7/a0-a6
 

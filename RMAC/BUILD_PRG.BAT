@@ -1,24 +1,29 @@
+@COLOR 06 & MODE CON
 @ECHO OFF
 @CLS
-REM ---------------------------------------
-REM -*- NOEXTRA PROGRAM COMPRESSION KIT -*-
-REM ---------------------------------------
+
+REM ----------------------------------------------------
+REM -*- NOEXTRA PROGRAM RMAC AND COMPRESSION PROGRAM -*-
+REM ----------------------------------------------------
 
 SET NAME=Intro_46
 SET NAMEASMFILE=%NAME%.S
 SET NAMEPRGFILE=%NAME%.PRG
 SET NAMETOSFILE=%NAME%.TOS
 SET NAMEERRFILE=%NAME%.ERR
-SET NAMETXTFILE=%NAME%.ASM
 
-del %NAMETOSFILE% 2>NUL
-del %NAMETXTFILE% 2>NUL
-del %NAMEERRFILE% 2>NUL
+del *.bak 2>NUL 1>NUL
+del %NAMEPRGFILE% 2>NUL 1>NUL
+del %NAMETOSFILE% 2>NUL 1>NUL
+del %NAMEERRFILE% 2>NUL 1>NUL
 
-SET FOLDER-BIN=.\_bin\
-
-SET RMAC=%FOLDER-BIN%rmac-2.2.7-win64.exe
-SET OPTIONS=-px -v -s -m68000 -l%NAMETXTFILE% -e%NAMEERRFILE%
+SET FOLDER-BIN=E:\Steem\E\RMAC\
+SET RMAC-EXE=%FOLDER-BIN%rmac-2.2.24-win64.exe
+SET RMAC-EXE-NEW=%FOLDER-BIN%rmac-2.7.3-win64.exe
+SET OPTIONS-RMAC=-px -v -m68000 -v -l%NAMETXTFILE% -e%NAMEERRFILE%
+SET OPTIONS-RMAC-DEBUG=-px -v -s -x -m68000 -l%NAMETXTFILE% -e%NAMEERRFILE%
+SET PROGRAM=%RMAC-EXE-NEW%
+IF NOT EXIST %PROGRAM% GOTO :Error_Tools_Access
 
 ::
 :: http://rmac.is-slick.com/manual/rmac.html#the-command-line
@@ -29,21 +34,22 @@ SET OPTIONS=-px -v -s -m68000 -l%NAMETXTFILE% -e%NAMEERRFILE%
 :: -m   -> Switch CPU type
 ::
 
-ECHO -*- NOEXTRA ASSEMBLER PROGRAM COMPILATION KIT -*-
-ECHO -------------------------------- ASSEMBLE -------------------------------
-ECHO %RMAC% %OPTIONS% %NAMEASMFILE%
-ECHO -------------------------------------------------------------------------
-%RMAC% %OPTIONS% %NAMEASMFILE%
-IF ERRORLEVEL 1 GOTO :Error_label
-ECHO ------------------------------ TEST ISSUES ------------------------------
-IF EXIST %NAMEERRFILE% GOTO :Error_label
-ECHO --------------------------------- DONE! ---------------------------------
+ECHO ------------------------------------------------------------
+ECHO -*- NOEXTRA COMPILATION with RMAC AND COMPRESSION SCRIPT -*-
+ECHO ----------------------- ASSEMBLE ---------------------------
+ECHO %RMAC-EXE-NEW% %OPTIONS-RMAC% %NAMEASMFILE%
+ECHO --------------------------------------------------------------
+%RMAC-EXE% %OPTIONS-RMAC% %NAMEASMFILE%
+IF ERRORLEVEL 1 GOTO :Error_Compilation
+ECHO ----------------------- COMPILED! ----------------------------
 GOTO :End_label
 
-:Error_label
-ECHO -------------------------------- ERROR(S) -------------------------------
-TYPE %NAMEERRFILE%
-PAUSE
+:Error_Compilation
+ECHO ------------------- COMPILATION ERROR(S) ---------------------
+GOTO :End_label
 
 :End_label
+ECHO ------------------------ WARNING(S) --------------------------
+IF EXIST %NAMEERRFILE% TYPE %NAMEERRFILE%
+PAUSE
 @ECHO ON
